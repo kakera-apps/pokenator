@@ -3,11 +3,57 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>POKÉNATOR | ポケモン推理クイズ</title>
+    <title>POKÉNATOR | 種族値・周辺情報から当てるポケモン推理クイズ</title>
     <meta
       name="description"
-      content="種族値・周辺情報からポケモンを当てるデイリー推理クイズ。"
+      content="種族値・努力値・生態データ・覚える技・特性・シルエットなど、だんだん増える6つのヒントからポケモンを当てる無料推理クイズ。全1,025種対応・毎日1問デイリーチャレンジ＆世代別フリープレイ搭載。"
     />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://pokenator.kakera-apps.workers.dev/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="POKÉNATOR" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:url" content="https://pokenator.kakera-apps.workers.dev/" />
+    <meta property="og:title" content="POKÉNATOR | 種族値・周辺情報から当てるポケモン推理クイズ" />
+    <meta
+      property="og:description"
+      content="種族値・覚える技・特性・シルエットなど段階的に増える6つのヒントからポケモンを当てる無料クイズ。全1,025種対応！"
+    />
+    <meta property="og:image" content="https://pokenator.kakera-apps.workers.dev/ogp.png" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="POKÉNATOR | 種族値・周辺情報から当てるポケモン推理クイズ" />
+    <meta
+      name="twitter:description"
+      content="種族値だけで一撃正解できる？全1,025種対応のデイリーポケモン推理クイズ。"
+    />
+    <meta name="twitter:image" content="https://pokenator.kakera-apps.workers.dev/ogp.png" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "POKÉNATOR",
+        "alternateName": "ポケネーター",
+        "url": "https://pokenator.kakera-apps.workers.dev/",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "ja",
+        "isAccessibleForFree": true,
+        "description": "種族値・努力値・生態データ・覚える技・特性・シルエットなど6つのヒントからポケモンを当てる無料推理クイズゲーム。全1,025種対応。",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "JPY"
+        }
+      }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -17,6 +63,14 @@
   </head>
   <body class="bg-white text-neutral-900 antialiased selection:bg-neutral-900 selection:text-white">
     <div id="root"></div>
+    <noscript>
+      <div style="max-width: 512px; margin: 40px auto; padding: 16px; font-family: sans-serif;">
+        <h1>POKÉNATOR（ポケネーター）｜ポケモン推理クイズ</h1>
+        <p>
+          種族値・努力値・生態データ・覚える技・登場世代・タイプ・特性・シルエットの6つのヒントからポケモンを当てる無料クイズゲームです。全1,025種対応、毎日1問のデイリーチャレンジと世代別フリープレイが遊べます。遊ぶにはJavaScriptを有効にしてください。
+        </p>
+      </div>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
