@@ -49,7 +49,7 @@ jobs:
           BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
           BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
-          SITE_URL: "https://pokenator.kakera-apps.workers.dev"
+          SITE_URL: "https://pokenator.junkproduct.com"
           INPUT_MODE: ${{ github.event.inputs.mode || 'auto' }}
           INPUT_PLATFORM: ${{ github.event.inputs.platform || 'all' }}
           INPUT_DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}

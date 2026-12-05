@@ -3,9 +3,16 @@
   "name": "pokenator",
   "compatibility_date": "2026-12-05",
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
   },
   "observability": {
     "enabled": true
-  }
+  },
+  "routes": [
+    {
+      "pattern": "pokenator.junkproduct.com",
+      "custom_domain": true
+    }
+  ]
 }

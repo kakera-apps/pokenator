@@ -26,9 +26,9 @@ import urllib.request
 from typing import Any, Dict, List, Optional
 
 SITE_URL = os.environ.get(
-    "SITE_URL", "https://pokenator.kakera-apps.workers.dev"
+    "SITE_URL", "https://pokenator.junkproduct.com"
 ).rstrip("/")
-UA = "Pokenator/1.0 (https://pokenator.kakera-apps.workers.dev) sns-poster"
+UA = "Pokenator/1.0 (https://pokenator.junkproduct.com) sns-poster"
 TIMEOUT = 20
 
 GEN_INFO = {
